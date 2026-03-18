@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feet & Rate Calculator · Sq ft to Bill (Rs)</title>
+  
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>
+      ⚡ Feet & Rate
+      <span>Sq ft → Bill</span>
+    </h1>
+    <div class="subhead">
+      Width (ft) × Length (ft) = Area (sq ft) &nbsp; | &nbsp; Rate (Rs/sq ft)
+    </div>
+
+    <!-- Width input -->
+    <div class="input-field">
+      <label><i>📏</i> Width (feet)</label>
+      <div class="input-wrapper">
+        <input type="number" id="width" placeholder="0" step="any" min="0" value="">
+        <span class="unit-badge">ft</span>
+      </div>
+    </div>
+
+    <!-- Length input -->
+    <div class="input-field">
+      <label><i>📐</i> Length (feet)</label>
+      <div class="input-wrapper">
+        <input type="number" id="length" placeholder="0" step="any" min="0" value="">
+        <span class="unit-badge">ft</span>
+      </div>
+    </div>
+
+    <!-- Rate input (Pakistani Rs) -->
+    <div class="input-field">
+      <label><i>💰</i> Rate (Rs per sq ft)</label>
+      <div class="input-wrapper">
+        <input type="number" id="rate" placeholder="0" step="any" min="0" value="">
+        <span class="unit-badge">Rs</span>
+      </div>
+      <div class="rate-hint">
+        <span>ⓘ</span> Total bill = Area × Rate
+      </div>
+    </div>
+
+    <!-- Results panel -->
+    <div class="result-panel">
+      <div class="result-row">
+        <span class="result-label">Total area</span>
+        <span class="result-value" id="areaOutput">0.00 ft²</span>
+      </div>
+      <div class="result-row">
+        <span class="result-label">Total bill</span>
+        <span class="result-value bill" id="billOutput">Rs 0.00</span>
+      </div>
+    </div>
+
+    <!-- Reset button -->
+    <button class="reset-btn" id="resetBtn" type="button">
+      <span>⟲</span> Reset All
+    </button>
+    <div class="footnote">
+      * Negative values are treated as zero. Enter dimensions in feet, rate in Rs.
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
